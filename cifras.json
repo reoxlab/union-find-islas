@@ -1,0 +1,10 @@
+{
+  "cruces": 3204,
+  "islas_iniciales": 3204,
+  "calles_que_conectan": 3203,
+  "calles_revisadas": 4382,
+  "km_red": 131.90831,
+  "saltos_con_compresion": 7246,
+  "saltos_sin_compresion": 9788,
+  "ahorro_saltos_pct": 25.970576215774418
+}
